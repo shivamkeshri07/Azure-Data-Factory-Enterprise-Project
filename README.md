@@ -3,7 +3,8 @@
 An end-to-end, 100% pure **Azure Data Factory (ADF)** data engineering project covering hybrid on-premises ingestion, modern incremental loading, Medallion Architecture transformations via Mapping Data Flows, automated failure alerting, and CI/CD deployment.
 
 ## Architecture
-![Project Architecture](architecture/adf_architecture.png)
+<img width="1280" height="720" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/5531ffcc-d69d-4f86-af25-1041f1223d06" />
+
 
 ## Tech Stack
 - **Orchestration & ETL:** Azure Data Factory (`Parent Pipeline`, Mapping Data Flows)
